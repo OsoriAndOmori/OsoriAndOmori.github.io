@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="354" viewBox="0 0 720 354" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect width="720" height="354" rx="10" fill="#f7f6f2"/>
+<text x="360" y="32" font-size="17" fill="#222" text-anchor="middle" font-weight="700">WHERE ordered_at &gt;= '2026-11-01'</text>
+<text x="23" y="68" font-size="14" fill="#222" text-anchor="start" font-weight="700">ordered_at 으로 정렬된 경우 — 블록 6개 중 1개만 읽는다</text>
+<rect x="23" y="80" width="104" height="86" rx="8" fill="#fff" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="75" y="102" font-size="12" fill="#555" text-anchor="middle">블록 1</text>
+<text x="75" y="128" font-size="13" fill="#222" text-anchor="middle">min 01-01</text>
+<text x="75" y="150" font-size="13" fill="#222" text-anchor="middle">max 02-28</text>
+<rect x="137" y="80" width="104" height="86" rx="8" fill="#fff" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="189" y="102" font-size="12" fill="#555" text-anchor="middle">블록 2</text>
+<text x="189" y="128" font-size="13" fill="#222" text-anchor="middle">min 03-01</text>
+<text x="189" y="150" font-size="13" fill="#222" text-anchor="middle">max 04-30</text>
+<rect x="251" y="80" width="104" height="86" rx="8" fill="#fff" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="303" y="102" font-size="12" fill="#555" text-anchor="middle">블록 3</text>
+<text x="303" y="128" font-size="13" fill="#222" text-anchor="middle">min 05-01</text>
+<text x="303" y="150" font-size="13" fill="#222" text-anchor="middle">max 06-30</text>
+<rect x="365" y="80" width="104" height="86" rx="8" fill="#fff" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="417" y="102" font-size="12" fill="#555" text-anchor="middle">블록 4</text>
+<text x="417" y="128" font-size="13" fill="#222" text-anchor="middle">min 07-01</text>
+<text x="417" y="150" font-size="13" fill="#222" text-anchor="middle">max 08-31</text>
+<rect x="479" y="80" width="104" height="86" rx="8" fill="#fff" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="531" y="102" font-size="12" fill="#555" text-anchor="middle">블록 5</text>
+<text x="531" y="128" font-size="13" fill="#222" text-anchor="middle">min 09-01</text>
+<text x="531" y="150" font-size="13" fill="#222" text-anchor="middle">max 10-31</text>
+<rect x="593" y="80" width="104" height="86" rx="8" fill="#ffcf8a" stroke="#c0392b" stroke-width="3"/>
+<text x="645" y="102" font-size="12" fill="#555" text-anchor="middle">블록 6</text>
+<text x="645" y="128" font-size="13" fill="#222" text-anchor="middle">min 11-01</text>
+<text x="645" y="150" font-size="13" fill="#222" text-anchor="middle">max 11-30</text>
+<text x="23" y="208" font-size="14" fill="#222" text-anchor="start" font-weight="700">뒤섞여 저장된 경우 — min/max 범위가 다 겹쳐서 전부 읽는다</text>
+<rect x="23" y="220" width="104" height="86" rx="8" fill="#ffcf8a" stroke="#c0392b" stroke-width="3"/>
+<text x="75" y="242" font-size="12" fill="#555" text-anchor="middle">블록 1</text>
+<text x="75" y="268" font-size="13" fill="#222" text-anchor="middle">min 01-03</text>
+<text x="75" y="290" font-size="13" fill="#222" text-anchor="middle">max 11-28</text>
+<rect x="137" y="220" width="104" height="86" rx="8" fill="#ffcf8a" stroke="#c0392b" stroke-width="3"/>
+<text x="189" y="242" font-size="12" fill="#555" text-anchor="middle">블록 2</text>
+<text x="189" y="268" font-size="13" fill="#222" text-anchor="middle">min 01-01</text>
+<text x="189" y="290" font-size="13" fill="#222" text-anchor="middle">max 11-30</text>
+<rect x="251" y="220" width="104" height="86" rx="8" fill="#ffcf8a" stroke="#c0392b" stroke-width="3"/>
+<text x="303" y="242" font-size="12" fill="#555" text-anchor="middle">블록 3</text>
+<text x="303" y="268" font-size="13" fill="#222" text-anchor="middle">min 02-11</text>
+<text x="303" y="290" font-size="13" fill="#222" text-anchor="middle">max 11-19</text>
+<rect x="365" y="220" width="104" height="86" rx="8" fill="#ffcf8a" stroke="#c0392b" stroke-width="3"/>
+<text x="417" y="242" font-size="12" fill="#555" text-anchor="middle">블록 4</text>
+<text x="417" y="268" font-size="13" fill="#222" text-anchor="middle">min 01-09</text>
+<text x="417" y="290" font-size="13" fill="#222" text-anchor="middle">max 11-25</text>
+<rect x="479" y="220" width="104" height="86" rx="8" fill="#ffcf8a" stroke="#c0392b" stroke-width="3"/>
+<text x="531" y="242" font-size="12" fill="#555" text-anchor="middle">블록 5</text>
+<text x="531" y="268" font-size="13" fill="#222" text-anchor="middle">min 03-02</text>
+<text x="531" y="290" font-size="13" fill="#222" text-anchor="middle">max 11-29</text>
+<rect x="593" y="220" width="104" height="86" rx="8" fill="#ffcf8a" stroke="#c0392b" stroke-width="3"/>
+<text x="645" y="242" font-size="12" fill="#555" text-anchor="middle">블록 6</text>
+<text x="645" y="268" font-size="13" fill="#222" text-anchor="middle">min 01-05</text>
+<text x="645" y="290" font-size="13" fill="#222" text-anchor="middle">max 11-27</text>
+<text x="360" y="336" font-size="12.5" fill="#444" text-anchor="middle">블록마다 저장해 둔 min/max 만 보고 건너뛸지 정한다 (zone map)</text>
+</svg>
